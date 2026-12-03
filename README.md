@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/SaiAdityya/DSA/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/SaiAdityya/DSA/tree/master/0014-longest-common-prefix) |
 | [0041-first-missing-positive](https://github.com/SaiAdityya/DSA/tree/master/0041-first-missing-positive) |
+| [0073-set-matrix-zeroes](https://github.com/SaiAdityya/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/SaiAdityya/DSA/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SaiAdityya/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/SaiAdityya/DSA/tree/master/0136-single-number) |
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/SaiAdityya/DSA/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/SaiAdityya/DSA/tree/master/0013-roman-to-integer) |
 | [0041-first-missing-positive](https://github.com/SaiAdityya/DSA/tree/master/0041-first-missing-positive) |
+| [0073-set-matrix-zeroes](https://github.com/SaiAdityya/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/SaiAdityya/DSA/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/SaiAdityya/DSA/tree/master/0242-valid-anagram) |
 | [0645-set-mismatch](https://github.com/SaiAdityya/DSA/tree/master/0645-set-mismatch) |
@@ -102,4 +104,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SaiAdityya/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Matrix
+|  |
+| ------- |
+| [0073-set-matrix-zeroes](https://github.com/SaiAdityya/DSA/tree/master/0073-set-matrix-zeroes) |
 <!---LeetCode Topics End-->
