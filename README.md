@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/SaiAdityya/DSA/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/SaiAdityya/DSA/tree/master/0014-longest-common-prefix) |
 | [0041-first-missing-positive](https://github.com/SaiAdityya/DSA/tree/master/0041-first-missing-positive) |
+| [0048-rotate-image](https://github.com/SaiAdityya/DSA/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/SaiAdityya/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/SaiAdityya/DSA/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SaiAdityya/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/SaiAdityya/DSA/tree/master/0013-roman-to-integer) |
+| [0048-rotate-image](https://github.com/SaiAdityya/DSA/tree/master/0048-rotate-image) |
 | [1903-largest-odd-number-in-string](https://github.com/SaiAdityya/DSA/tree/master/1903-largest-odd-number-in-string) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/SaiAdityya/DSA/tree/master/3345-smallest-divisible-digit-product-i) |
 ## Enumeration
@@ -109,5 +111,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/SaiAdityya/DSA/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/SaiAdityya/DSA/tree/master/0073-set-matrix-zeroes) |
 <!---LeetCode Topics End-->
