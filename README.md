@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/SaiAdityya/DSA/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/SaiAdityya/DSA/tree/master/0169-majority-element) |
 | [0645-set-mismatch](https://github.com/SaiAdityya/DSA/tree/master/0645-set-mismatch) |
+| [0877-stone-game](https://github.com/SaiAdityya/DSA/tree/master/0877-stone-game) |
 ## Hash Table
 |  |
 | ------- |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/SaiAdityya/DSA/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/SaiAdityya/DSA/tree/master/0048-rotate-image) |
 | [0292-nim-game](https://github.com/SaiAdityya/DSA/tree/master/0292-nim-game) |
+| [0877-stone-game](https://github.com/SaiAdityya/DSA/tree/master/0877-stone-game) |
 | [1903-largest-odd-number-in-string](https://github.com/SaiAdityya/DSA/tree/master/1903-largest-odd-number-in-string) |
 | [2235-add-two-integers](https://github.com/SaiAdityya/DSA/tree/master/2235-add-two-integers) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/SaiAdityya/DSA/tree/master/3345-smallest-divisible-digit-product-i) |
@@ -110,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SaiAdityya/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0877-stone-game](https://github.com/SaiAdityya/DSA/tree/master/0877-stone-game) |
 ## Matrix
 |  |
 | ------- |
@@ -123,10 +126,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/SaiAdityya/DSA/tree/master/0292-nim-game) |
+| [0877-stone-game](https://github.com/SaiAdityya/DSA/tree/master/0877-stone-game) |
 ## Game Theory
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/SaiAdityya/DSA/tree/master/0292-nim-game) |
+| [0877-stone-game](https://github.com/SaiAdityya/DSA/tree/master/0877-stone-game) |
 ## Nim Game
 |  |
 | ------- |
@@ -135,4 +140,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/SaiAdityya/DSA/tree/master/0292-nim-game) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/SaiAdityya/DSA/tree/master/0877-stone-game) |
 <!---LeetCode Topics End-->
