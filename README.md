@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/SaiAdityya/DSA/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/SaiAdityya/DSA/tree/master/0169-majority-element) |
 | [0645-set-mismatch](https://github.com/SaiAdityya/DSA/tree/master/0645-set-mismatch) |
+| [0704-binary-search](https://github.com/SaiAdityya/DSA/tree/master/0704-binary-search) |
 | [0877-stone-game](https://github.com/SaiAdityya/DSA/tree/master/0877-stone-game) |
 ## Hash Table
 |  |
@@ -144,4 +145,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/SaiAdityya/DSA/tree/master/0877-stone-game) |
+## Binary Search
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/SaiAdityya/DSA/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
